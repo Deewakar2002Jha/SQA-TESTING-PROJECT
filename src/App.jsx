@@ -14,6 +14,7 @@ const CountButtonPlusMinus = () => {
                 <h1 className="mb-6 text-6xl font-bold text-gray-800">{count}</h1>
 
                 <div className="flex justify-center gap-4">
+                    <h1>hello to new feature</h1>
                     <button
                         onClick={() => setCount(count + 1)}
                         className="rounded-lg bg-green-500 px-6 py-3 text-lg font-semibold text-white transition hover:bg-green-600 active:scale-95"
